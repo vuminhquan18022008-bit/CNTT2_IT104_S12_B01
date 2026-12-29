@@ -1,7 +1,7 @@
 # Phiếu kết quả đo trang cũ
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Vũ Minh Quân
+Lớp: CNTT2
 Trình duyệt và phiên bản (chrome://version hoặc edge://version): ...
 
 | Việc đo (chế độ thiết bị, 390 px) | Kết quả bạn thấy |
